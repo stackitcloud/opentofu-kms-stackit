@@ -6,5 +6,5 @@ github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
 github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
 github.com/stackitcloud/stackit-sdk-go/core v0.27.2 h1:jfVARlOHwNVsycx8v9TAlL/+pzLwJOzV40UiE+HWHQA=
 github.com/stackitcloud/stackit-sdk-go/core v0.27.2/go.mod h1:SzK1EGzuBP/MUgUxLyR0mmqOO3h0RbDH6bst7eyqkXE=
-github.com/stackitcloud/stackit-sdk-go/services/kms v1.14.1 h1:YvC0801d6t/uV7OkmVLxoYcCcZPgNTE+1LZr1LRetzo=
-github.com/stackitcloud/stackit-sdk-go/services/kms v1.14.1/go.mod h1:b2sNdcVO0nAHBuYkb7o/U9RIrXEuzcEpDi6ag5Fyu9Y=
+github.com/stackitcloud/stackit-sdk-go/services/kms v1.14.2 h1:/c5N6XHkiusyMShH1vhARVsMPEeeGOKi4eGJqZtOIgA=
+github.com/stackitcloud/stackit-sdk-go/services/kms v1.14.2/go.mod h1:jpppM91C6izqI6/LzT/nP9zRzY9OSCChFaEs7sBuBjQ=
